@@ -20,4 +20,4 @@ __pycache__/
 .vscode/
 .idea/
 
-processmap_agent.egg-info/
+processmap_agent.egg-info/.github/workflows/
