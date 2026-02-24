@@ -1,0 +1,29 @@
+openapi: 3.0.3
+info:
+  title: ProcessMap Agent
+  version: 0.1.0
+paths:
+  /healthz:
+    get:
+      responses:
+        '200':
+          description: OK
+  /v1/analyze:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProcessInput'
+      responses:
+        '200':
+          description: AnalysisResult
+components:
+  schemas:
+    ProcessInput:
+      type: object
+      required: [process_text]
+      properties:
+        process_text:
+          type: string

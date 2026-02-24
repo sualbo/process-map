@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AnalysisResult",
+  "type": "object",
+  "required": ["tldr", "process_spec", "diagrams", "automation_opportunities", "clarifying_questions", "validation_report"],
+  "properties": {
+    "version": {"type": "string"},
+    "tldr": {"type": "string"},
+    "process_spec": {"type": "object"},
+    "diagrams": {"type": "array"},
+    "automation_opportunities": {"type": "array"},
+    "clarifying_questions": {"type": "array"},
+    "validation_report": {"type": "object"}
+  }
+}

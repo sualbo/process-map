@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProcessInput",
+  "type": "object",
+  "required": ["process_text"],
+  "properties": {
+    "process_text": {"type": "string", "minLength": 1},
+    "roles": {"type": "array", "items": {"type": "string"}},
+    "goal": {"type": ["string", "null"]},
+    "desired_formats": {"type": "array", "items": {"enum": ["mermaid", "bpmn_io"]}},
+    "process_name": {"type": ["string", "null"]},
+    "tools": {"type": "array", "items": {"type": "string"}},
+    "sla_hours": {"type": ["integer", "null"], "minimum": 1}
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "input": {
+    "process_text": "Заявка получена. Дальше обработка и закрытие.",
+    "desired_formats": ["mermaid"]
+  }
+}
